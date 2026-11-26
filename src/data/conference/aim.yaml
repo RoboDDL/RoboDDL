@@ -23,7 +23,7 @@ knownEditions:
     link: "https://aim2027.com/"
     deadlineSourceLabel: "AIM 2027 Call for Papers V2 (tentative dates)"
     deadlineSourceUrl: "https://aim2027.com/wp-content/uploads/2026/09/AIM2027_CFP_V2.pdf"
-    note: "The conference website and September 2026 CFP list January 26, 2027 as the tentative contributed/invited paper deadline, conflicting with March 2 on the IEEE RAS calendar. The conference CFP takes precedence. No cutoff time or timezone is published; countdown temporarily assumes end-of-day PST."
+    note: "The conference website and September 2026 CFP list January 26, 2027 as the tentative contributed/invited paper deadline, conflicting with March 2 on the IEEE RAS calendar. The conference CFP takes precedence. No cutoff time or timezone is published; countdown temporarily assumes end-of-day PST. The separate TMECH/AIM Focused Section closes December 23, 2026; its cutoff time and timezone are not published, and the homepage labels the key dates tentative. This journal submission does not replace the ordinary conference-paper deadline. Source: https://aim2027.com/informationforauthors/."
   - year: 2026
     paperDeadline: "2026-03-24T23:59:59"
     timezone: "AoE"
