@@ -139,7 +139,9 @@ function ConferenceCard({ venue, language, isFavorite, onToggleFavorite }: Confe
                     <div className="meta-head">
                       <div className="meta-label">
                         <CalendarDays className="h-4 w-4" />
-                        {text.venue.paperDdl}
+                        {venue.paperDeadlineLabel
+                          ? getCountdownLabel(venue.paperDeadlineLabel, language)
+                          : text.venue.paperDdl}
                       </div>
                       {venue.isEstimated ? <span className="pill pill-warn">{text.venue.estimatedLong}</span> : null}
                     </div>
@@ -238,6 +240,12 @@ function ConferenceCard({ venue, language, isFavorite, onToggleFavorite }: Confe
                     <ExternalLink className="h-4 w-4" />
                     {text.venue.website}
                   </a>
+                  {venue.submissionUrl ? (
+                    <a href={venue.submissionUrl} target="_blank" rel="noreferrer" className="action-button">
+                      <ExternalLink className="h-4 w-4" />
+                      {language === 'zh-CN' ? '投稿入口' : 'Submission portal'}
+                    </a>
+                  ) : null}
                   {venue.homepage ? (
                     <a href={venue.homepage} target="_blank" rel="noreferrer" className="action-button">
                       <Globe2 className="h-4 w-4" />

@@ -1291,6 +1291,10 @@ a {
     gap: 0.5rem;
   }
 
+  .calendar-item-stage {
+    grid-column: 1 / -1;
+  }
+
   .calendar-item {
     min-width: 0;
     gap: 0.375rem;

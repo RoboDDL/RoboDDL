@@ -1,5 +1,5 @@
 import { VenueView } from '../data/conferences';
-import { getLocale, Language, uiText } from '../i18n';
+import { getCountdownLabel, getLocale, Language, uiText } from '../i18n';
 
 interface SubmissionCalendarProps {
   venues: VenueView[];
@@ -88,17 +88,19 @@ function SubmissionCalendar({ venues, now, favoriteVenueIds, language }: Submiss
               {month.venues.map((venue) => (
                 <div
                   key={venue.id}
-                  className={
+                  className={(
                     favoriteVenueIds.includes(venue.id)
                       ? 'calendar-item calendar-item-following'
                       : 'calendar-item'
-                  }
+                  ) + (venue.paperDeadlineLabel ? ' calendar-item-stage' : '')}
                 >
                   <span>{venue.title}</span>
-                  <span>
+                  <span title={getCountdownLabel(venue.countdownLabel, language)}>
                     {venue.countdownLabel === 'Abstract deadline'
                       ? text.calendar.abstractShort
-                      : text.calendar.paperShort}{' '}
+                      : venue.paperDeadlineLabel
+                        ? getCountdownLabel(venue.paperDeadlineLabel, language, true)
+                        : text.calendar.paperShort}{' '}
                     {getDeadlineDay(venue)}
                   </span>
                 </div>

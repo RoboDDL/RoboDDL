@@ -560,7 +560,7 @@ export function getRatingFilterLabel(value: RatingFilter, language: Language): s
   return ratingFilterLabels[value][language];
 }
 
-export function getCountdownLabel(value: string | undefined, language: Language): string | undefined {
+export function getCountdownLabel(value: string | undefined, language: Language, compact = false): string | undefined {
   if (!value) {
     return value;
   }
@@ -571,6 +571,11 @@ export function getCountdownLabel(value: string | undefined, language: Language)
 
   if (value === 'Paper deadline') {
     return uiText[language].venue.paperDeadline;
+  }
+
+  if (value === 'Stage 1 extended abstract') {
+    if (compact) return language === 'zh-CN' ? '阶段1' : 'Stage 1';
+    return language === 'zh-CN' ? '第一阶段扩展摘要' : value;
   }
 
   return value;

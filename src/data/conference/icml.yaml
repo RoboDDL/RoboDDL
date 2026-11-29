@@ -25,7 +25,7 @@ knownEditions:
     link: "https://icml.cc/Conferences/2027"
     deadlineSourceLabel: "ICML 2027 Main Conference Call for Papers"
     deadlineSourceUrl: "https://icml.cc/Conferences/2027/CallForPapers"
-    note: "Main-track abstracts are due January 14 and full papers January 22, 2027, both at 23:59 AoE. Supplementary material has no separate later deadline. January 8 is the submission opening and recommended OpenReview account creation date, not the paper deadline. Position papers have a dedicated CFP but are submitted through the main track by selecting the Position Paper contribution type. The published CFP and dates page supersede stale homepage text saying deadlines are unannounced. Expo: July 31; tutorials: August 1; main conference: August 2-4; workshops: August 5-6."
+    note: "Main-track abstracts are due January 14 and full papers January 22, 2027, both at 23:59 AoE. Supplementary material has no separate later deadline. The recommended OpenReview account creation date is December 31, 2026 AoE; submissions open January 8, 2027. Neither is the paper deadline. Position papers have a dedicated CFP but are submitted through the main track by selecting the Position Paper contribution type. The published CFP and dates page supersede stale homepage text saying deadlines are unannounced. Expo: July 31; tutorials: August 1; main conference: August 2-4; workshops: August 5-6."
   - year: 2026
     paperDeadline: "2026-01-28T23:59:59"
     abstractDeadline: "2026-01-23T23:59:59"

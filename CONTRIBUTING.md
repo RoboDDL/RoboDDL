@@ -146,6 +146,7 @@ Supported timezones come from [`src/utils/dateUtils.ts`](./src/utils/dateUtils.t
 - Include `paperDeadline`, `timezone`, `conferenceDates`, `location`, and source links for official editions.
 - If the next edition is not announced yet, keep the latest official edition and let the site estimate the next cycle.
 - `abstractDeadline` is optional.
+- An official edition may set `paperDeadlineLabel` for a named submission stage (for example, `"Stage 1 extended abstract"`) and `submissionUrl` for its official submission portal. The stage label is used on the card, details, and calendar when that deadline is targeted. These fields are not carried into estimated future editions; preserve the underlying official deadline and source.
 - Use `cycleYears: 2` only for non-annual venues such as `ECCV`.
 - `futureHints` is optional and only meant for future date/location/link context when the next deadline is still estimated.
 - The newest official item in `knownEditions` is the fallback reference for future estimation.

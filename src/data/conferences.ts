@@ -32,6 +32,8 @@ interface VenueRecordBase {
 interface KnownEdition {
   year: number;
   paperDeadline: string;
+  paperDeadlineLabel?: string;
+  submissionUrl?: string;
   abstractDeadline?: string;
   timezone: string;
   conferenceDates: string;
@@ -89,6 +91,8 @@ export interface VenueView {
   submissionModel: SubmissionModel;
   year?: number;
   paperDeadline?: string;
+  paperDeadlineLabel?: string;
+  submissionUrl?: string;
   abstractDeadline?: string;
   timezone?: string;
   countdownLabel?: string;
@@ -159,7 +163,7 @@ function resolveDeadlineVenue(record: DeadlineVenueRecord, now: Date): VenueView
     const countdownLabel =
       abstractDeadline && parseDeadlineToUtcMs(abstractDeadline, displayTimezone) > nowMs
         ? 'Abstract deadline'
-        : 'Paper deadline';
+        : upcomingOfficial.paperDeadlineLabel ?? 'Paper deadline';
 
     return {
       id: `${record.slug}-${upcomingOfficial.year}`,
@@ -182,6 +186,8 @@ function resolveDeadlineVenue(record: DeadlineVenueRecord, now: Date): VenueView
       submissionModel: 'deadline',
       year: upcomingOfficial.year,
       paperDeadline,
+      paperDeadlineLabel: upcomingOfficial.paperDeadlineLabel,
+      submissionUrl: upcomingOfficial.submissionUrl,
       abstractDeadline,
       timezone: displayTimezone,
       countdownLabel,
