@@ -18,6 +18,16 @@ keywords:
 submissionModel: "deadline"
 cycleYears: 2
 knownEditions:
+  - year: 2027
+    paperDeadline: "2027-03-11T23:59:59"
+    abstractDeadline: "2027-03-04T23:59:59"
+    timezone: "AoE"
+    conferenceDates: "October 3-7, 2027"
+    location: "Hong Kong Convention and Exhibition Centre, Hong Kong"
+    link: "https://iccv.thecvf.com/Conferences/2027"
+    deadlineSourceLabel: "ICCV 2027 official dates page"
+    deadlineSourceUrl: "https://iccv.thecvf.com/Conferences/2027/Dates"
+    note: "The official dates page announces main-conference paper enrollment on March 4 and full-paper submission on March 11, 2027, both AoE. The early deadline is paper enrollment, not a separate abstract-only track. The countdown represents the end of each published AoE date; the page does not separately print a clock time. No supplementary-material deadline is listed. Workshop proposals (February 17 AoE) and demos (July 15, time and timezone unpublished) are separate calls and do not extend the main-paper deadline. Conference dates follow the dates page and homepage heading: October 3-7, with workshops October 3-4 and the main conference October 5-7. The homepage venue paragraph still says October 2-8 at HKCEC; this official-source conflict remains unresolved."
   - year: 2025
     paperDeadline: "2025-03-07T23:59:59"
     abstractDeadline: "2025-03-03T23:59:59"
@@ -28,9 +38,3 @@ knownEditions:
     deadlineSourceLabel: "ICCV 2025 dates page"
     deadlineSourceUrl: "https://iccv.thecvf.com/Conferences/2025/Dates"
     note: "The official dates page lists deadlines in Honolulu time (HST, UTC-10)."
-futureHints:
-  - year: 2027
-    conferenceDates: "October 3-7, 2027"
-    location: "Hong Kong Convention and Exhibition Centre, Hong Kong"
-    link: "https://iccv.thecvf.com/Conferences/2027"
-    note: "The official dates page and homepage heading now list October 3-7, 2027: workshops and tutorials October 3-4, main conference October 5-7. The homepage venue paragraph still says October 2-8 at HKCEC; this source conflict remains unresolved as of October 27, 2026. This record follows the detailed dates page: https://iccv.thecvf.com/Conferences/2027/Dates. The submission deadline remains estimated until the official CFP is published."
